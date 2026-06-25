@@ -16,15 +16,20 @@ Tento konektor je **tenký klient** - len zavolá SoonaR API cez sieť. Žiadna 
 
 ## Predpoklady
 1. **Claude Desktop** (stiahni: https://claude.ai/download).
-2. **Python 3.10+** (https://www.python.org/downloads/). Pri inštalácii na Windows zaškrtni
+2. **Git** (https://git-scm.com/downloads). Na Windows nainštaluj "Git for Windows"
+   s predvolenými nastaveniami. Slúži na stiahnutie tohto konektora cez `git clone`.
+   (Ak Git nechceš, môžeš si repo stiahnuť aj ako ZIP - viď krok 1.)
+3. **Python 3.10+** (https://www.python.org/downloads/). Pri inštalácii na Windows zaškrtni
    **"Add Python to PATH"**.
-3. **Tvoj API token** - pošle ti ho admin (damia). Je to tvoj osobný kľúč, **nezdieľaj ho**.
+4. **Tvoj API token** - pošle ti ho admin (damia). Je to tvoj osobný kľúč, **nezdieľaj ho**.
 
 ## 1) Stiahni konektor
-Naklonuj repo (alebo stiahni ako ZIP a rozbaľ), napr. do `C:\Users\<ty>\soonar-mcp`:
+**Možnosť A - Git (odporúčané):** naklonuj repo, napr. do `C:\Users\<ty>\soonar-mcp`:
 ```bash
 git clone <URL-tohto-repa> soonar-mcp
 ```
+**Možnosť B - bez Gitu:** na stránke repa klikni **Code -> Download ZIP**, rozbaľ ho
+(napr. do `C:\Users\<ty>\soonar-mcp`).
 
 ## 2) Nainštaluj závislosti
 V priečinku konektora spusti:
