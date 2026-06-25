@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "soonar": {
+      "command": "python",
+      "args": ["C:\\Users\\TVOJE_MENO\\soonar-mcp\\mcp_server.py"],
+      "env": {
+        "SOONAR_API_URL": "https://soonar.zvar.it",
+        "SOONAR_API_TOKEN": "VLOZ_SVOJ_TOKEN"
+      }
+    }
+  }
+}
